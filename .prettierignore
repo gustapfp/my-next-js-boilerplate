@@ -1,0 +1,6 @@
+// .prettierignore
+!.storybookAdd commentMore actions
+!.jest
+build
+coverage
+.next
